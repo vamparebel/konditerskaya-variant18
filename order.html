@@ -7,7 +7,9 @@
   <title>Индивидуальный заказ — Крошка</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  
+  <script src="js/forms.js" defer></script>
+<script src="js/order.js" defer></script>
+<script src="js/currency.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -50,10 +52,10 @@
   <div class="field"><label for="order-phone">Телефон</label><input id="order-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+7 (999) 123-45-67" aria-describedby="order-phone-hint order-phone-error"><p class="hint" id="order-phone-hint">Российский номер: +7 или 8 и ещё 10 цифр.</p><p class="field-error" id="order-phone-error"></p></div></div>
   <div class="field"><label for="pickup-date">Дата самовывоза</label><input id="pickup-date" name="date" type="date" required aria-describedby="pickup-date-hint pickup-date-error"><p class="hint" id="pickup-date-hint">Выберите будущую дату.</p><p class="field-error" id="pickup-date-error"></p></div>
 </fieldset>
-<button class="button" id="order-submit" type="button" disabled>Проверить и рассчитать</button><p class="small">Пример заказа. Расчёт будет подключён во второй практической.</p><div class="form-result" id="order-result" role="status" hidden></div>
-
+<button class="button" id="order-submit" type="submit" disabled>Проверить и рассчитать</button><p class="small">Предварительный расчёт. Заказ не отправляется и не сохраняется.</p><div class="form-result" id="order-result" role="status" hidden></div>
+<noscript><p>Чтобы рассчитать заказ и проверить данные, включите JavaScript.</p></noscript>
 </form></section>
-<aside class="order-summary" aria-labelledby="summary-title"><div class="summary-card"><p class="eyebrow">Ваш маленький праздник</p><h2 id="summary-title">Предварительный расчёт</h2><img src="assets/strawberry.jpg" width="640" height="480" alt="Фотография клубничного торта"><p class="summary-name" id="summary-name">Клубничное облако</p><dl class="summary-lines"><div><dt>Основа</dt><dd id="summary-base">1 600 ₽ × 1 кг</dd></div><div><dt>Начинка</dt><dd id="summary-filling">Без доплаты</dd></div><div><dt>Надпись</dt><dd id="summary-inscription">Без надписи</dd></div></dl><div class="summary-total"><span>Итого</span><strong id="order-total">1 600 ₽</strong></div></div></aside></div>
+<aside class="order-summary" aria-labelledby="summary-title"><div class="summary-card"><p class="eyebrow">Ваш маленький праздник</p><h2 id="summary-title">Предварительный расчёт</h2><img src="assets/strawberry.jpg" width="640" height="480" alt="Фотография клубничного торта"><p class="summary-name" id="summary-name">Клубничное облако</p><dl class="summary-lines"><div><dt>Основа</dt><dd id="summary-base">1 600 ₽ × 1 кг</dd></div><div><dt>Начинка</dt><dd id="summary-filling">Без доплаты</dd></div><div><dt>Надпись</dt><dd id="summary-inscription">Без надписи</dd></div></dl><div class="summary-total"><span>Итого</span><strong id="order-total">1 600 ₽</strong></div><section class="currency-panel" aria-labelledby="currency-title"><p class="eyebrow">Для справки</p><h3 id="currency-title">Стоимость в другой валюте</h3><p id="currency-status" role="status">Загружаем курсы валют…</p><p class="currency-result" id="currency-result" hidden></p><button class="text-button" id="currency-retry" type="button" disabled>Обновить курсы</button><p class="small">Оплата рассчитывается в рублях. Источник: <a href="https://www.cbr-xml-daily.ru/" target="_blank" rel="noopener noreferrer">Курсы валют, API</a>.</p></section></div></aside></div>
 
 </main>
 <footer class="site-footer"><div class="container footer-inner"><p><strong>крошка</strong> · Испечём ваш маленький праздник.</p><p>Учебный сайт · Вариант 18<br>Данные и контакты вымышлены. <a href="contacts.html#photos">Источники фотографий</a></p></div></footer>

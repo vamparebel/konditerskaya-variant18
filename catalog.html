@@ -7,7 +7,7 @@
   <title>Каталог тортов — Крошка</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  
+  <script src="js/catalog.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -40,10 +40,10 @@
 
 <section class="container page-intro"><p class="eyebrow">Кусочек хорошего дня</p><h1>Наши торты</h1><p class="lead">От знакомой классики до ярких ягодных вкусов. Все торты можно дополнить вашей надписью.</p></section>
 <section class="container catalog-section" aria-labelledby="catalog-title"><h2 class="visually-hidden" id="catalog-title">Каталог и подбор тортов</h2>
-  <form id="filter-form" class="filter-bar"><div class="field"><label for="category">Вкус</label><select id="category" name="category" disabled><option value="all">Все вкусы</option><option value="Ягодные">Ягодные</option><option value="Шоколадные">Шоколадные</option><option value="Классические">Классические</option><option value="Фруктовые">Фруктовые</option></select></div>
-  <div class="field"><label for="sort">Порядок</label><select id="sort" name="sort" disabled><option value="default">Как в каталоге</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></div>
-  <button class="button button-outline" type="reset" disabled>Сбросить</button><p class="catalog-count" id="catalog-count" aria-live="polite">Найдено тортов: 12</p></form>
-  <p class="muted">Фильтрация и сортировка будут подключены в следующей практической.</p>
+  <form id="filter-form" class="filter-bar"><div class="field"><label for="category">Вкус</label><select id="category" name="category"><option value="all">Все вкусы</option><option value="Ягодные">Ягодные</option><option value="Шоколадные">Шоколадные</option><option value="Классические">Классические</option><option value="Фруктовые">Фруктовые</option></select></div>
+  <div class="field"><label for="sort">Порядок</label><select id="sort" name="sort"><option value="default">Как в каталоге</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></div>
+  <button class="button button-outline" type="reset">Сбросить</button><p class="catalog-count" id="catalog-count" aria-live="polite">Найдено тортов: 12</p></form>
+  <noscript><p>Для фильтрации включите JavaScript. Все торты доступны ниже.</p></noscript>
   <ul id="catalog-list" class="product-grid"><li class="product-card" data-category="Ягодные" data-price="1600" data-name="Клубничное облако">
   <article>
     <a class="card-image" href="cake-strawberry.html" aria-label="Подробнее о торте «Клубничное облако»"><img src="assets/strawberry.jpg" width="640" height="480" loading="lazy" alt="Торт «Клубничное облако»: ягодные вкус, крем и украшения"><span class="card-badge">Наш любимый</span></a>
