@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Кондитерская Крошка: торты, выбор начинки и индивидуальное оформление. Учебный проект, вариант 18.">
+  <title>Индивидуальный заказ — Крошка</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Крошка — главная"><img src="assets/logo.svg" width="46" height="46" alt="Логотип: торт со свечой"><span>крошка<span class="brand-caption">кондитерская</span></span></a>
+    <nav aria-label="Основная навигация">
+      <ul class="nav-list">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><details class="cake-menu"><summary>О тортах</summary><ul><li><a href="cake-strawberry.html">Клубничное облако</a></li>
+<li><a href="cake-chocolate.html">Три шоколада</a></li>
+<li><a href="cake-honey.html">Медовый</a></li>
+<li><a href="cake-red-velvet.html">Красный бархат</a></li>
+<li><a href="cake-pistachio.html">Фисташка и малина</a></li>
+<li><a href="cake-lemon.html">Лимонный</a></li>
+<li><a href="cake-blueberry.html">Черничный</a></li>
+<li><a href="cake-carrot.html">Морковный</a></li>
+<li><a href="cake-mango.html">Манго-маракуйя</a></li>
+<li><a href="cake-cherry.html">Шоколад и вишня</a></li>
+<li><a href="cake-vanilla.html">Ванильный</a></li>
+<li><a href="cake-caramel.html">Карамельный</a></li></ul></details></li>
+        <li><a href="order.html" aria-current="page">Заказать торт</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="container page-intro"><p class="eyebrow">Добавьте немного своего</p><h1>Торт для вашего повода</h1><p class="lead">Любимый вкус, подходящий размер и те самые слова сверху.</p></section>
+<div class="container order-layout"><section aria-labelledby="constructor-title"><h2 id="constructor-title">Соберём ваш торт</h2><form id="order-form" class="form-panel" novalidate>
+<fieldset><legend><span class="step-number">01</span> Вкус и размер</legend>
+  <div class="field"><label for="cake">Основа торта</label><select id="cake" name="cake"><option value="strawberry" data-price="1600">Клубничное облако — 1 600 ₽/кг</option><option value="chocolate" data-price="1800">Три шоколада — 1 800 ₽/кг</option><option value="honey" data-price="1400">Медовый — 1 400 ₽/кг</option><option value="red-velvet" data-price="1700">Красный бархат — 1 700 ₽/кг</option><option value="pistachio" data-price="2100">Фисташка и малина — 2 100 ₽/кг</option><option value="lemon" data-price="1500">Лимонный — 1 500 ₽/кг</option><option value="blueberry" data-price="1750">Черничный — 1 750 ₽/кг</option><option value="carrot" data-price="1550">Морковный — 1 550 ₽/кг</option><option value="mango" data-price="1900">Манго-маракуйя — 1 900 ₽/кг</option><option value="cherry" data-price="1850">Шоколад и вишня — 1 850 ₽/кг</option><option value="vanilla" data-price="1450">Ванильный — 1 450 ₽/кг</option><option value="caramel" data-price="1650">Карамельный — 1 650 ₽/кг</option></select></div>
+  <div class="field-row"><div class="field"><label for="filling">Дополнительная начинка</label><select id="filling" name="filling"><option value="0">Сливочная · без доплаты</option><option value="150">Шоколадная · +150 ₽/кг</option><option value="250">Ягодная · +250 ₽/кг</option></select></div><div class="field"><label for="size">Размер торта</label><select id="size" name="size"><option value="1">1 кг · около 6 порций</option><option value="1.5">1,5 кг · около 9 порций</option><option value="2">2 кг · около 12 порций</option><option value="3">3 кг · около 18 порций</option></select></div></div>
+  <div class="field"><label for="inscription">Надпись на торте <span class="optional">· по желанию</span></label><input id="inscription" name="inscription" type="text" maxlength="40" placeholder="Например, «С днём рождения, Маша!»" aria-describedby="inscription-hint inscription-error"><p class="hint" id="inscription-hint">До 40 символов. Надпись стоит 200 ₽.</p><p class="field-error" id="inscription-error"></p></div>
+</fieldset>
+<fieldset><legend><span class="step-number">02</span> Данные получателя</legend>
+  <div class="field-row"><div class="field"><label for="order-name">Ваше имя</label><input id="order-name" name="name" type="text" required minlength="2" maxlength="60" autocomplete="given-name" placeholder="Как к вам обращаться" aria-describedby="order-name-error"><p class="field-error" id="order-name-error"></p></div>
+  <div class="field"><label for="order-phone">Телефон</label><input id="order-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+7 (999) 123-45-67" aria-describedby="order-phone-hint order-phone-error"><p class="hint" id="order-phone-hint">Российский номер: +7 или 8 и ещё 10 цифр.</p><p class="field-error" id="order-phone-error"></p></div></div>
+  <div class="field"><label for="pickup-date">Дата самовывоза</label><input id="pickup-date" name="date" type="date" required aria-describedby="pickup-date-hint pickup-date-error"><p class="hint" id="pickup-date-hint">Выберите будущую дату.</p><p class="field-error" id="pickup-date-error"></p></div>
+</fieldset>
+<button class="button" id="order-submit" type="button" disabled>Проверить и рассчитать</button><p class="small">Пример заказа. Расчёт будет подключён во второй практической.</p><div class="form-result" id="order-result" role="status" hidden></div>
+
+</form></section>
+<aside class="order-summary" aria-labelledby="summary-title"><div class="summary-card"><p class="eyebrow">Ваш маленький праздник</p><h2 id="summary-title">Предварительный расчёт</h2><img src="assets/strawberry.jpg" width="640" height="480" alt="Фотография клубничного торта"><p class="summary-name" id="summary-name">Клубничное облако</p><dl class="summary-lines"><div><dt>Основа</dt><dd id="summary-base">1 600 ₽ × 1 кг</dd></div><div><dt>Начинка</dt><dd id="summary-filling">Без доплаты</dd></div><div><dt>Надпись</dt><dd id="summary-inscription">Без надписи</dd></div></dl><div class="summary-total"><span>Итого</span><strong id="order-total">1 600 ₽</strong></div></div></aside></div>
+
+</main>
+<footer class="site-footer"><div class="container footer-inner"><p><strong>крошка</strong> · Испечём ваш маленький праздник.</p><p>Учебный сайт · Вариант 18<br>Данные и контакты вымышлены. <a href="contacts.html#photos">Источники фотографий</a></p></div></footer>
+</body>
+</html>

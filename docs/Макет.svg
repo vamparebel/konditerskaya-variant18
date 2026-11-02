@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <rect width="1200" height="820" fill="#fffaf2"/>
+  <g font-family="Arial, sans-serif" fill="#362c29">
+    <text x="40" y="40" font-size="24">Крошка · набросок структуры · вариант 18</text>
+    <g stroke="#b8a99b" fill="#f3e9da">
+      <rect x="40" y="70" width="730" height="65" rx="6"/>
+      <rect x="40" y="155" width="355" height="210" rx="6"/>
+      <rect x="415" y="155" width="355" height="210" rx="6"/>
+      <rect x="40" y="385" width="730" height="50" rx="6"/>
+      <rect x="40" y="500" width="230" height="170" rx="6"/>
+      <rect x="290" y="500" width="230" height="170" rx="6"/>
+      <rect x="540" y="500" width="230" height="170" rx="6"/>
+      <rect x="40" y="690" width="730" height="65" rx="6"/>
+      <rect x="840" y="70" width="320" height="685" rx="12" fill="#fffdf8"/>
+      <rect x="855" y="85" width="290" height="90" rx="5"/>
+      <rect x="855" y="195" width="290" height="120" rx="5"/>
+      <rect x="855" y="335" width="290" height="170" rx="5"/>
+      <rect x="855" y="560" width="290" height="150" rx="5"/>
+    </g>
+    <g font-size="18">
+      <text x="60" y="110">Логотип + меню всех разделов</text>
+      <text x="60" y="210">Главный заголовок</text><text x="60" y="245">Описание кондитерской</text><text x="60" y="310">[Каталог] [Собрать заказ]</text>
+      <text x="440" y="250">Иллюстрация торта</text><text x="440" y="285">Название и ссылка</text>
+      <text x="60" y="418">Ингредиенты · начинка · праздник</text>
+      <text x="40" y="478">Шесть тортов: изображение → описание → цена</text>
+      <text x="70" y="585">Торт 1</text><text x="320" y="585">Торт 2</text><text x="570" y="585">Торт 3</text>
+      <text x="60" y="730">Приглашение собрать заказ / подвал</text>
+      <text x="874" y="120">Логотип</text><text x="874" y="150">Меню с переносом строк</text>
+      <text x="874" y="240">Заголовок</text><text x="874" y="275">Описание и кнопки</text>
+      <text x="874" y="425">Иллюстрация торта</text>
+      <text x="874" y="540">Карточки: одна в ряд</text><text x="874" y="640">Торт 1</text>
+    </g>
+    <text x="40" y="795" font-size="15">Каталог: фильтры + карточки. Заказ: форма + итог. На телефоне блоки располагаются друг под другом.</text>
+  </g>
+</svg>
