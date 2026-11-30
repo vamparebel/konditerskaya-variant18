@@ -1,0 +1,20 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_PATH: /app/data/konditerskaya.sqlite3
+      COOKIE_SECURE: "${COOKIE_SECURE:-0}"
+      PORT: "8000"
+      DEMO_EMAIL: "${DEMO_EMAIL:-}"
+      DEMO_PASSWORD: "${DEMO_PASSWORD:-}"
+      DEMO_NAME: "${DEMO_NAME:-Проверка}"
+      DEMO_EMAIL: "${DEMO_EMAIL:-}"
+      DEMO_PASSWORD: "${DEMO_PASSWORD:-}"
+      DEMO_NAME: "${DEMO_NAME:-Проверка}"
+    volumes:
+      - bakery-data:/app/data
+
+volumes:
+  bakery-data:
