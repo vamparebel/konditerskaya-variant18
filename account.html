@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Кондитерская Крошка: торты, выбор начинки и индивидуальное оформление. Учебный проект, вариант 18.">
+  <title>Личный кабинет — Крошка</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
+  
+<script src="js/forms.js" defer></script>
+<script src="js/account.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Крошка — главная"><img src="assets/logo.svg" width="46" height="46" alt="Логотип: торт со свечой"><span>крошка<span class="brand-caption">кондитерская</span></span></a>
+    <nav aria-label="Основная навигация">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><details class="cake-menu"><summary>О тортах</summary><ul><li><a href="cake-strawberry.html">Клубничное облако</a></li>
+<li><a href="cake-chocolate.html">Три шоколада</a></li>
+<li><a href="cake-honey.html">Медовый</a></li>
+<li><a href="cake-red-velvet.html">Красный бархат</a></li>
+<li><a href="cake-pistachio.html">Фисташка и малина</a></li>
+<li><a href="cake-lemon.html">Лимонный</a></li>
+<li><a href="cake-blueberry.html">Черничный</a></li>
+<li><a href="cake-carrot.html">Морковный</a></li>
+<li><a href="cake-mango.html">Манго-маракуйя</a></li>
+<li><a href="cake-cherry.html">Шоколад и вишня</a></li>
+<li><a href="cake-vanilla.html">Ванильный</a></li>
+<li><a href="cake-caramel.html">Карамельный</a></li><li><a href="cake.html?id=raspberry-vanilla">Ваниль и малина</a></li><li><a href="cake.html?id=orange-chocolate">Шоколад и апельсин</a></li><li><a href="cake.html?id=honey-caramel">Медовый с карамелью</a></li></ul></details></li>
+        <li><a href="order.html">Заказать торт</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="account.html">Личный кабинет</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main"><section class="container page-intro"><p class="eyebrow">Ваши заказы</p><h1>Личный кабинет</h1><p class="lead">Войдите, чтобы сохранить заказ и посмотреть его состав.</p></section>
+<div class="container account-layout" id="auth-panels">
+<section><h2>Вход</h2><form id="login-form" class="form-panel" novalidate><div class="field"><label for="login-email">Почта</label><input id="login-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="login-email-error"><p class="field-error" id="login-email-error"></p></div><div class="field"><label for="login-password">Пароль</label><input id="login-password" name="password" type="password" autocomplete="current-password" minlength="8" maxlength="128" required aria-describedby="login-password-error"><p class="field-error" id="login-password-error"></p></div><button class="button" type="submit">Войти</button><p class="form-result" id="login-result" role="status" hidden></p></form></section>
+<section><h2>Регистрация</h2><form id="register-form" class="form-panel" novalidate><div class="field"><label for="register-name">Имя</label><input id="register-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="60" required aria-describedby="register-name-error"><p class="field-error" id="register-name-error"></p></div><div class="field"><label for="register-email">Почта</label><input id="register-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="register-email-error"><p class="field-error" id="register-email-error"></p></div><div class="field"><label for="register-password">Пароль — от 8 символов</label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required aria-describedby="register-password-error"><p class="field-error" id="register-password-error"></p></div><button class="button" type="submit">Зарегистрироваться</button><p class="form-result" id="register-result" role="status" hidden></p></form></section></div>
+<section class="container account-content" id="account-content" hidden><p id="profile-name"></p><button id="logout" class="button button-outline" type="button">Выйти</button><h2>Мои заказы</h2><p id="orders-status" role="status"></p><ul id="orders-list" class="orders-list"></ul><a href="order.html" class="button">Новый заказ</a></section><p class="container" id="account-status" role="status">Проверяем вход…</p></main>
+<footer class="site-footer"><div class="container footer-inner"><p><strong>крошка</strong> · Испечём ваш маленький праздник.</p><p>Учебный сайт · Вариант 18<br>Данные и контакты вымышлены. <a href="contacts.html#photos">Источники фотографий</a></p></div></footer>
+</body>
+</html>

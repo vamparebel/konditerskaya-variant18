@@ -6,7 +6,7 @@ const feedbackName = document.getElementById("feedback-name");
 const feedbackEmail = document.getElementById("feedback-email");
 const feedbackMessage = document.getElementById("feedback-message");
 
-feedbackForm.addEventListener("submit", function (event) {
+feedbackForm.addEventListener("submit", async function (event) {
   event.preventDefault();
   feedbackResult.hidden = true;
   const nameValid = validateName(feedbackName);
@@ -23,10 +23,20 @@ feedbackForm.addEventListener("submit", function (event) {
     focusFirstError(feedbackForm);
     return;
   }
-  // Никаких отправок: сервер появится только в ПР 3.
-  feedbackResult.textContent = feedbackName.value.trim()
-    + ", сообщение проверено. Поля заполнены корректно. Отправка и сохранение пока не выполняются.";
-  feedbackResult.hidden = false;
+  const button = feedbackForm.querySelector('button[type="submit"]');
+  button.disabled = true;
+  try {
+    await apiRequest("/api/feedback", {
+      name: feedbackName.value.trim(), email: feedbackEmail.value.trim(),
+      message: feedbackMessage.value.trim()
+    });
+    feedbackResult.textContent = feedbackName.value.trim() + ", сообщение сохранено. Спасибо за обратную связь!";
+  } catch (error) {
+    feedbackResult.textContent = error.message;
+  } finally {
+    button.disabled = false;
+    feedbackResult.hidden = false;
+  }
 });
 
 clearErrorsOnInput(feedbackForm, feedbackResult);

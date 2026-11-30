@@ -7,6 +7,7 @@
   <title>Индивидуальный заказ — Крошка</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
   <script src="js/forms.js" defer></script>
 <script src="js/order.js" defer></script>
 <script src="js/currency.js" defer></script>
@@ -31,9 +32,10 @@
 <li><a href="cake-mango.html">Манго-маракуйя</a></li>
 <li><a href="cake-cherry.html">Шоколад и вишня</a></li>
 <li><a href="cake-vanilla.html">Ванильный</a></li>
-<li><a href="cake-caramel.html">Карамельный</a></li></ul></details></li>
+<li><a href="cake-caramel.html">Карамельный</a></li><li><a href="cake.html?id=raspberry-vanilla">Ваниль и малина</a></li><li><a href="cake.html?id=orange-chocolate">Шоколад и апельсин</a></li><li><a href="cake.html?id=honey-caramel">Медовый с карамелью</a></li></ul></details></li>
         <li><a href="order.html" aria-current="page">Заказать торт</a></li>
         <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="account.html">Личный кабинет</a></li>
       </ul>
     </nav>
   </div>
@@ -42,8 +44,9 @@
 
 <section class="container page-intro"><p class="eyebrow">Добавьте немного своего</p><h1>Торт для вашего повода</h1><p class="lead">Любимый вкус, подходящий размер и те самые слова сверху.</p></section>
 <div class="container order-layout"><section aria-labelledby="constructor-title"><h2 id="constructor-title">Соберём ваш торт</h2><form id="order-form" class="form-panel" novalidate>
+<p id="order-status" role="status">Загружаем торты…</p>
 <fieldset><legend><span class="step-number">01</span> Вкус и размер</legend>
-  <div class="field"><label for="cake">Основа торта</label><select id="cake" name="cake"><option value="strawberry" data-price="1600">Клубничное облако — 1 600 ₽/кг</option><option value="chocolate" data-price="1800">Три шоколада — 1 800 ₽/кг</option><option value="honey" data-price="1400">Медовый — 1 400 ₽/кг</option><option value="red-velvet" data-price="1700">Красный бархат — 1 700 ₽/кг</option><option value="pistachio" data-price="2100">Фисташка и малина — 2 100 ₽/кг</option><option value="lemon" data-price="1500">Лимонный — 1 500 ₽/кг</option><option value="blueberry" data-price="1750">Черничный — 1 750 ₽/кг</option><option value="carrot" data-price="1550">Морковный — 1 550 ₽/кг</option><option value="mango" data-price="1900">Манго-маракуйя — 1 900 ₽/кг</option><option value="cherry" data-price="1850">Шоколад и вишня — 1 850 ₽/кг</option><option value="vanilla" data-price="1450">Ванильный — 1 450 ₽/кг</option><option value="caramel" data-price="1650">Карамельный — 1 650 ₽/кг</option></select></div>
+  <div class="field"><label for="cake">Основа торта</label><select id="cake" name="cake" disabled><option value="">Загружаем торты…</option></select></div>
   <div class="field-row"><div class="field"><label for="filling">Дополнительная начинка</label><select id="filling" name="filling"><option value="0">Сливочная · без доплаты</option><option value="150">Шоколадная · +150 ₽/кг</option><option value="250">Ягодная · +250 ₽/кг</option></select></div><div class="field"><label for="size">Размер торта</label><select id="size" name="size"><option value="1">1 кг · около 6 порций</option><option value="1.5">1,5 кг · около 9 порций</option><option value="2">2 кг · около 12 порций</option><option value="3">3 кг · около 18 порций</option></select></div></div>
   <div class="field"><label for="inscription">Надпись на торте <span class="optional">· по желанию</span></label><input id="inscription" name="inscription" type="text" maxlength="40" placeholder="Например, «С днём рождения, Маша!»" aria-describedby="inscription-hint inscription-error"><p class="hint" id="inscription-hint">До 40 символов. Надпись стоит 200 ₽.</p><p class="field-error" id="inscription-error"></p></div>
 </fieldset>
@@ -52,10 +55,10 @@
   <div class="field"><label for="order-phone">Телефон</label><input id="order-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+7 (999) 123-45-67" aria-describedby="order-phone-hint order-phone-error"><p class="hint" id="order-phone-hint">Российский номер: +7 или 8 и ещё 10 цифр.</p><p class="field-error" id="order-phone-error"></p></div></div>
   <div class="field"><label for="pickup-date">Дата самовывоза</label><input id="pickup-date" name="date" type="date" required aria-describedby="pickup-date-hint pickup-date-error"><p class="hint" id="pickup-date-hint">Выберите будущую дату.</p><p class="field-error" id="pickup-date-error"></p></div>
 </fieldset>
-<button class="button" id="order-submit" type="submit" disabled>Проверить и рассчитать</button><p class="small">Предварительный расчёт. Заказ не отправляется и не сохраняется.</p><div class="form-result" id="order-result" role="status" hidden></div>
+<button class="button" id="order-submit" type="submit" disabled>Сохранить заказ</button><p class="small">Для сохранения заказа <a href="account.html">войдите или зарегистрируйтесь</a>.</p><div class="form-result" id="order-result" role="status" hidden></div>
 <noscript><p>Чтобы рассчитать заказ и проверить данные, включите JavaScript.</p></noscript>
 </form></section>
-<aside class="order-summary" aria-labelledby="summary-title"><div class="summary-card"><p class="eyebrow">Ваш маленький праздник</p><h2 id="summary-title">Предварительный расчёт</h2><img src="assets/strawberry.jpg" width="640" height="480" alt="Фотография клубничного торта"><p class="summary-name" id="summary-name">Клубничное облако</p><dl class="summary-lines"><div><dt>Основа</dt><dd id="summary-base">1 600 ₽ × 1 кг</dd></div><div><dt>Начинка</dt><dd id="summary-filling">Без доплаты</dd></div><div><dt>Надпись</dt><dd id="summary-inscription">Без надписи</dd></div></dl><div class="summary-total"><span>Итого</span><strong id="order-total">1 600 ₽</strong></div><section class="currency-panel" aria-labelledby="currency-title"><p class="eyebrow">Для справки</p><h3 id="currency-title">Стоимость в другой валюте</h3><p id="currency-status" role="status">Загружаем курсы валют…</p><p class="currency-result" id="currency-result" hidden></p><button class="text-button" id="currency-retry" type="button" disabled>Обновить курсы</button><p class="small">Оплата рассчитывается в рублях. Источник: <a href="https://www.cbr-xml-daily.ru/" target="_blank" rel="noopener noreferrer">Курсы валют, API</a>.</p></section></div></aside></div>
+<aside class="order-summary" aria-labelledby="summary-title"><div class="summary-card"><p class="eyebrow">Ваш маленький праздник</p><h2 id="summary-title">Предварительный расчёт</h2><img id="summary-image" width="640" height="480" alt="" hidden><p class="summary-name" id="summary-name">Выберите торт</p><dl class="summary-lines"><div><dt>Основа</dt><dd id="summary-base">—</dd></div><div><dt>Начинка</dt><dd id="summary-filling">Без доплаты</dd></div><div><dt>Надпись</dt><dd id="summary-inscription">Без надписи</dd></div></dl><div class="summary-total"><span>Итого</span><strong id="order-total">—</strong></div><section class="currency-panel" aria-labelledby="currency-title"><p class="eyebrow">Для справки</p><h3 id="currency-title">Стоимость в другой валюте</h3><p id="currency-status" role="status">Загружаем курсы валют…</p><p class="currency-result" id="currency-result" hidden></p><button class="text-button" id="currency-retry" type="button" disabled>Обновить курсы</button><p class="small">Оплата рассчитывается в рублях. Источник: <a href="https://www.cbr-xml-daily.ru/" target="_blank" rel="noopener noreferrer">Курсы валют, API</a>.</p></section></div></aside></div>
 
 </main>
 <footer class="site-footer"><div class="container footer-inner"><p><strong>крошка</strong> · Испечём ваш маленький праздник.</p><p>Учебный сайт · Вариант 18<br>Данные и контакты вымышлены. <a href="contacts.html#photos">Источники фотографий</a></p></div></footer>

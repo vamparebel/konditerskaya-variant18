@@ -4,10 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Кондитерская Крошка: торты, выбор начинки и индивидуальное оформление. Учебный проект, вариант 18.">
-  <title>Торт «Манго-маракуйя» — Крошка</title>
+  <title>Торт — Крошка</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
   
+<script src="js/detail.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -29,19 +31,21 @@
 <li><a href="cake-mango.html" aria-current="page">Манго-маракуйя</a></li>
 <li><a href="cake-cherry.html">Шоколад и вишня</a></li>
 <li><a href="cake-vanilla.html">Ванильный</a></li>
-<li><a href="cake-caramel.html">Карамельный</a></li></ul></details></li>
+<li><a href="cake-caramel.html">Карамельный</a></li><li><a href="cake.html?id=raspberry-vanilla">Ваниль и малина</a></li><li><a href="cake.html?id=orange-chocolate">Шоколад и апельсин</a></li><li><a href="cake.html?id=honey-caramel">Медовый с карамелью</a></li></ul></details></li>
         <li><a href="order.html">Заказать торт</a></li>
         <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="account.html">Личный кабинет</a></li>
       </ul>
     </nav>
   </div>
 </header>
 <main id="main">
 
-<div class="container breadcrumbs"><a href="catalog.html">Каталог</a><span aria-hidden="true">/</span><span>Манго-маракуйя</span></div>
-<article class="container product-detail"><div class="detail-image"><img src="assets/mango.jpg" width="640" height="480" alt="Торт «Манго-маракуйя»: кремовое покрытие и украшения со вкусом начинки"></div>
-<div class="detail-copy"><p class="eyebrow">Фруктовые · ручная работа</p><h1>Манго-маракуйя</h1><p class="lead">Ванильный бисквит, сливочный мусс и фруктовая прослойка из манго и маракуйи. Яркий вкус с лёгкой кислинкой.</p><p class="detail-price">1 900 ₽<span> / кг</span></p><p class="muted">Цена основы. Начинка, вес и надпись учитываются при расчёте индивидуального заказа.</p><a class="button" href="order.html?cake=mango">Собрать этот торт →</a>
-<dl class="specs"><div><dt>Размер</dt><dd>1 / 1,5 / 2 / 3 кг</dd></div><div><dt>Порции</dt><dd>Около 6 порций на 1 кг</dd></div><div><dt>Хранение</dt><dd>До 48 часов при +2…+6 °C</dd></div><div><dt>Аллергены</dt><dd>Молоко, яйца, пшеница</dd></div><div><dt>Оформление</dt><dd>Индивидуальная надпись до 40 символов</dd></div></dl></div></article>
+<div class="container breadcrumbs"><a href="catalog.html">Каталог</a><span aria-hidden="true">/</span><span id="cake-breadcrumb">Торт</span></div>
+<p class="container" id="data-status" role="status">Загружаем торт…</p>
+<article class="container product-detail" id="cake-detail" hidden><div class="detail-image"><img id="cake-image" width="640" height="480" alt=""></div>
+<div class="detail-copy"><p class="eyebrow" id="cake-category"></p><h1 id="cake-title">Торт</h1><p class="lead" id="cake-description"></p><p class="detail-price" id="cake-price"></p><p class="muted">Цена основы. Начинка, вес и надпись учитываются при расчёте индивидуального заказа.</p><a class="button" id="cake-order" href="order.html">Собрать этот торт</a>
+<dl class="specs"><div><dt>Размер</dt><dd>1 / 1,5 / 2 / 3 кг</dd></div><div><dt>Порции</dt><dd>Около 6 порций на 1 кг</dd></div><div><dt>Хранение</dt><dd>До 48 часов при +2…+6 °C</dd></div><div><dt>Ингредиенты</dt><dd id="cake-ingredients"></dd></div><div><dt>Оформление</dt><dd>Индивидуальная надпись до 40 символов</dd></div></dl></div></article>
 <section class="container care-note" aria-labelledby="care-title"><h2 id="care-title">Пара слов перед заказом</h2><p>Учитывайте аллергены при выборе. Фотография показывает пример оформления. Итоговую стоимость можно посмотреть на странице заказа.</p></section>
 
 </main>

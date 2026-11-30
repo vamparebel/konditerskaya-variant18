@@ -7,6 +7,7 @@
   <title>Каталог тортов — Крошка</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
   <script src="js/catalog.js" defer></script>
 </head>
 <body>
@@ -29,9 +30,10 @@
 <li><a href="cake-mango.html">Манго-маракуйя</a></li>
 <li><a href="cake-cherry.html">Шоколад и вишня</a></li>
 <li><a href="cake-vanilla.html">Ванильный</a></li>
-<li><a href="cake-caramel.html">Карамельный</a></li></ul></details></li>
+<li><a href="cake-caramel.html">Карамельный</a></li><li><a href="cake.html?id=raspberry-vanilla">Ваниль и малина</a></li><li><a href="cake.html?id=orange-chocolate">Шоколад и апельсин</a></li><li><a href="cake.html?id=honey-caramel">Медовый с карамелью</a></li></ul></details></li>
         <li><a href="order.html">Заказать торт</a></li>
         <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="account.html">Личный кабинет</a></li>
       </ul>
     </nav>
   </div>
@@ -42,69 +44,9 @@
 <section class="container catalog-section" aria-labelledby="catalog-title"><h2 class="visually-hidden" id="catalog-title">Каталог и подбор тортов</h2>
   <form id="filter-form" class="filter-bar"><div class="field"><label for="category">Вкус</label><select id="category" name="category"><option value="all">Все вкусы</option><option value="Ягодные">Ягодные</option><option value="Шоколадные">Шоколадные</option><option value="Классические">Классические</option><option value="Фруктовые">Фруктовые</option></select></div>
   <div class="field"><label for="sort">Порядок</label><select id="sort" name="sort"><option value="default">Как в каталоге</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></div>
-  <button class="button button-outline" type="reset">Сбросить</button><p class="catalog-count" id="catalog-count" aria-live="polite">Найдено тортов: 12</p></form>
-  <noscript><p>Для фильтрации включите JavaScript. Все торты доступны ниже.</p></noscript>
-  <ul id="catalog-list" class="product-grid"><li class="product-card" data-category="Ягодные" data-price="1600" data-name="Клубничное облако">
-  <article>
-    <a class="card-image" href="cake-strawberry.html" aria-label="Подробнее о торте «Клубничное облако»"><img src="assets/strawberry.jpg" width="640" height="480" loading="lazy" alt="Торт «Клубничное облако»: ягодные вкус, крем и украшения"><span class="card-badge">Наш любимый</span></a>
-    <div class="card-content"><p class="eyebrow">Ягодные</p><h3><a href="cake-strawberry.html">Клубничное облако</a></h3><p class="card-description">Ванильный бисквит, лёгкий сливочный крем и клубничная прослойка.</p><div class="card-bottom"><p><strong>1 600 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-strawberry.html" aria-label="Открыть торт «Клубничное облако»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Шоколадные" data-price="1800" data-name="Три шоколада">
-  <article>
-    <a class="card-image" href="cake-chocolate.html" aria-label="Подробнее о торте «Три шоколада»"><img src="assets/chocolate.jpg" width="640" height="480" loading="lazy" alt="Торт «Три шоколада»: шоколадные вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Шоколадные</p><h3><a href="cake-chocolate.html">Три шоколада</a></h3><p class="card-description">Шоколадный бисквит и три слоя крема: с белым, молочным и тёмным шоколадом.</p><div class="card-bottom"><p><strong>1 800 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-chocolate.html" aria-label="Открыть торт «Три шоколада»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1400" data-name="Медовый">
-  <article>
-    <a class="card-image" href="cake-honey.html" aria-label="Подробнее о торте «Медовый»"><img src="assets/honey.jpg" width="640" height="480" loading="lazy" alt="Торт «Медовый»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-honey.html">Медовый</a></h3><p class="card-description">Тонкие медовые коржи, сметанный крем и золотистая крошка.</p><div class="card-bottom"><p><strong>1 400 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-honey.html" aria-label="Открыть торт «Медовый»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1700" data-name="Красный бархат">
-  <article>
-    <a class="card-image" href="cake-red-velvet.html" aria-label="Подробнее о торте «Красный бархат»"><img src="assets/red-velvet.jpg" width="640" height="480" loading="lazy" alt="Торт «Красный бархат»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-red-velvet.html">Красный бархат</a></h3><p class="card-description">Красный бисквит с лёгкой ноткой какао и сливочным кремом.</p><div class="card-bottom"><p><strong>1 700 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-red-velvet.html" aria-label="Открыть торт «Красный бархат»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Ягодные" data-price="2100" data-name="Фисташка и малина">
-  <article>
-    <a class="card-image" href="cake-pistachio.html" aria-label="Подробнее о торте «Фисташка и малина»"><img src="assets/pistachio.jpg" width="640" height="480" loading="lazy" alt="Торт «Фисташка и малина»: ягодные вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Ягодные</p><h3><a href="cake-pistachio.html">Фисташка и малина</a></h3><p class="card-description">Фисташковый бисквит, крем-чиз и малиновая прослойка.</p><div class="card-bottom"><p><strong>2 100 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-pistachio.html" aria-label="Открыть торт «Фисташка и малина»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Фруктовые" data-price="1500" data-name="Лимонный">
-  <article>
-    <a class="card-image" href="cake-lemon.html" aria-label="Подробнее о торте «Лимонный»"><img src="assets/lemon.jpg" width="640" height="480" loading="lazy" alt="Торт «Лимонный»: фруктовые вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Фруктовые</p><h3><a href="cake-lemon.html">Лимонный</a></h3><p class="card-description">Воздушный бисквит с цедрой, сливочный крем и лимонный курд.</p><div class="card-bottom"><p><strong>1 500 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-lemon.html" aria-label="Открыть торт «Лимонный»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Ягодные" data-price="1750" data-name="Черничный">
-  <article>
-    <a class="card-image" href="cake-blueberry.html" aria-label="Подробнее о торте «Черничный»"><img src="assets/blueberry.jpg" width="640" height="480" loading="lazy" alt="Торт «Черничный»: ягодные вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Ягодные</p><h3><a href="cake-blueberry.html">Черничный</a></h3><p class="card-description">Ванильные коржи, нежный крем и черничное конфи.</p><div class="card-bottom"><p><strong>1 750 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-blueberry.html" aria-label="Открыть торт «Черничный»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1550" data-name="Морковный">
-  <article>
-    <a class="card-image" href="cake-carrot.html" aria-label="Подробнее о торте «Морковный»"><img src="assets/carrot.jpg" width="640" height="480" loading="lazy" alt="Торт «Морковный»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-carrot.html">Морковный</a></h3><p class="card-description">Пряный морковный бисквит с грецким орехом и сливочным кремом.</p><div class="card-bottom"><p><strong>1 550 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-carrot.html" aria-label="Открыть торт «Морковный»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Фруктовые" data-price="1900" data-name="Манго-маракуйя">
-  <article>
-    <a class="card-image" href="cake-mango.html" aria-label="Подробнее о торте «Манго-маракуйя»"><img src="assets/mango.jpg" width="640" height="480" loading="lazy" alt="Торт «Манго-маракуйя»: фруктовые вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Фруктовые</p><h3><a href="cake-mango.html">Манго-маракуйя</a></h3><p class="card-description">Ванильный бисквит, сливочный мусс и фруктовая прослойка из манго и маракуйи.</p><div class="card-bottom"><p><strong>1 900 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-mango.html" aria-label="Открыть торт «Манго-маракуйя»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Шоколадные" data-price="1850" data-name="Шоколад и вишня">
-  <article>
-    <a class="card-image" href="cake-cherry.html" aria-label="Подробнее о торте «Шоколад и вишня»"><img src="assets/cherry.jpg" width="640" height="480" loading="lazy" alt="Торт «Шоколад и вишня»: шоколадные вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Шоколадные</p><h3><a href="cake-cherry.html">Шоколад и вишня</a></h3><p class="card-description">Шоколадные коржи, сливочный крем с какао и вишнёвая прослойка.</p><div class="card-bottom"><p><strong>1 850 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-cherry.html" aria-label="Открыть торт «Шоколад и вишня»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1450" data-name="Ванильный">
-  <article>
-    <a class="card-image" href="cake-vanilla.html" aria-label="Подробнее о торте «Ванильный»"><img src="assets/vanilla.jpg" width="640" height="480" loading="lazy" alt="Торт «Ванильный»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-vanilla.html">Ванильный</a></h3><p class="card-description">Классический ванильный бисквит и сливочный крем.</p><div class="card-bottom"><p><strong>1 450 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-vanilla.html" aria-label="Открыть торт «Ванильный»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1650" data-name="Карамельный">
-  <article>
-    <a class="card-image" href="cake-caramel.html" aria-label="Подробнее о торте «Карамельный»"><img src="assets/caramel.jpg" width="640" height="480" loading="lazy" alt="Торт «Карамельный»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-caramel.html">Карамельный</a></h3><p class="card-description">Мягкий бисквит, сливочный крем и домашняя солёная карамель.</p><div class="card-bottom"><p><strong>1 650 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-caramel.html" aria-label="Открыть торт «Карамельный»">↗</a></div></div>
-  </article>
-</li></ul>
+  <button class="button button-outline" type="reset">Сбросить</button><p class="catalog-count" id="catalog-count" aria-live="polite">Загрузка…</p></form>
+  <noscript><p>Для загрузки каталога включите JavaScript.</p></noscript>
+  <p id="data-status" role="status">Загружаем каталог…</p><ul id="catalog-list" class="product-grid"></ul>
 </section>
 
 </main>

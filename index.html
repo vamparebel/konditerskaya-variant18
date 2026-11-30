@@ -7,7 +7,9 @@
   <title>Торты для ваших праздников — Крошка</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="js/api.js" defer></script>
   
+<script src="js/home.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -29,9 +31,10 @@
 <li><a href="cake-mango.html">Манго-маракуйя</a></li>
 <li><a href="cake-cherry.html">Шоколад и вишня</a></li>
 <li><a href="cake-vanilla.html">Ванильный</a></li>
-<li><a href="cake-caramel.html">Карамельный</a></li></ul></details></li>
+<li><a href="cake-caramel.html">Карамельный</a></li><li><a href="cake.html?id=raspberry-vanilla">Ваниль и малина</a></li><li><a href="cake.html?id=orange-chocolate">Шоколад и апельсин</a></li><li><a href="cake.html?id=honey-caramel">Медовый с карамелью</a></li></ul></details></li>
         <li><a href="order.html">Заказать торт</a></li>
         <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="account.html">Личный кабинет</a></li>
       </ul>
     </nav>
   </div>
@@ -39,41 +42,11 @@
 <main id="main">
 
 <section class="hero container">
-  <div class="hero-copy"><p class="eyebrow">Ручная работа. Тёплые моменты.</p><h1>Маленькие радости.<br><em>Большие поводы.</em></h1><p class="lead">Выберите любимый вкус, добавьте пару тёплых слов — и ваш особенный торт почти готов.</p><div class="button-row"><a class="button" href="catalog.html">Выбрать торт <span aria-hidden="true">↗</span></a><a class="text-link" href="order.html">Собрать свой заказ →</a></div><p class="hero-note">12 вкусов · от 1 кг · надпись по вашему желанию</p></div>
-  <div class="hero-art"><img src="assets/strawberry.jpg" width="640" height="480" alt="Фотография клубничного торта с кремом и ягодами"><div class="hero-caption"><span>Знакомьтесь, наш любимый</span><strong>Клубничное облако</strong><a href="cake-strawberry.html">О торте →</a></div></div>
+  <div class="hero-copy"><p class="eyebrow">Ручная работа. Тёплые моменты.</p><h1>Маленькие радости.<br><em>Большие поводы.</em></h1><p class="lead">Выберите любимый вкус, добавьте пару тёплых слов — и ваш особенный торт почти готов.</p><div class="button-row"><a class="button" href="catalog.html">Выбрать торт <span aria-hidden="true">↗</span></a><a class="text-link" href="order.html">Собрать свой заказ →</a></div><p class="hero-note">Торты с индивидуальным оформлением</p></div>
+  <div class="hero-art"><img width="640" height="480" alt="" hidden><div class="hero-caption"><span>Знакомьтесь, наш любимый</span><strong>Загружаем торт…</strong><a href="catalog.html">О торте →</a></div></div>
 </section>
 <div class="benefit-strip"><div class="container benefit-inner"><p><span aria-hidden="true">✳</span> Знакомые ингредиенты</p><p><span aria-hidden="true">✳</span> Начинка на ваш вкус</p><p><span aria-hidden="true">✳</span> Для маленьких и больших праздников</p></div></div>
-<section class="section container" aria-labelledby="popular-title"><div class="section-heading"><div><p class="eyebrow">Есть повод для кусочка</p><h2 id="popular-title">Выберите свой вкус</h2></div><a class="text-link" href="catalog.html">Все 12 тортов →</a></div><ul class="product-grid"><li class="product-card" data-category="Ягодные" data-price="1600" data-name="Клубничное облако">
-  <article>
-    <a class="card-image" href="cake-strawberry.html" aria-label="Подробнее о торте «Клубничное облако»"><img src="assets/strawberry.jpg" width="640" height="480" loading="lazy" alt="Торт «Клубничное облако»: ягодные вкус, крем и украшения"><span class="card-badge">Наш любимый</span></a>
-    <div class="card-content"><p class="eyebrow">Ягодные</p><h3><a href="cake-strawberry.html">Клубничное облако</a></h3><p class="card-description">Ванильный бисквит, лёгкий сливочный крем и клубничная прослойка.</p><div class="card-bottom"><p><strong>1 600 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-strawberry.html" aria-label="Открыть торт «Клубничное облако»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Шоколадные" data-price="1800" data-name="Три шоколада">
-  <article>
-    <a class="card-image" href="cake-chocolate.html" aria-label="Подробнее о торте «Три шоколада»"><img src="assets/chocolate.jpg" width="640" height="480" loading="lazy" alt="Торт «Три шоколада»: шоколадные вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Шоколадные</p><h3><a href="cake-chocolate.html">Три шоколада</a></h3><p class="card-description">Шоколадный бисквит и три слоя крема: с белым, молочным и тёмным шоколадом.</p><div class="card-bottom"><p><strong>1 800 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-chocolate.html" aria-label="Открыть торт «Три шоколада»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1400" data-name="Медовый">
-  <article>
-    <a class="card-image" href="cake-honey.html" aria-label="Подробнее о торте «Медовый»"><img src="assets/honey.jpg" width="640" height="480" loading="lazy" alt="Торт «Медовый»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-honey.html">Медовый</a></h3><p class="card-description">Тонкие медовые коржи, сметанный крем и золотистая крошка.</p><div class="card-bottom"><p><strong>1 400 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-honey.html" aria-label="Открыть торт «Медовый»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Классические" data-price="1700" data-name="Красный бархат">
-  <article>
-    <a class="card-image" href="cake-red-velvet.html" aria-label="Подробнее о торте «Красный бархат»"><img src="assets/red-velvet.jpg" width="640" height="480" loading="lazy" alt="Торт «Красный бархат»: классические вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Классические</p><h3><a href="cake-red-velvet.html">Красный бархат</a></h3><p class="card-description">Красный бисквит с лёгкой ноткой какао и сливочным кремом.</p><div class="card-bottom"><p><strong>1 700 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-red-velvet.html" aria-label="Открыть торт «Красный бархат»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Ягодные" data-price="2100" data-name="Фисташка и малина">
-  <article>
-    <a class="card-image" href="cake-pistachio.html" aria-label="Подробнее о торте «Фисташка и малина»"><img src="assets/pistachio.jpg" width="640" height="480" loading="lazy" alt="Торт «Фисташка и малина»: ягодные вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Ягодные</p><h3><a href="cake-pistachio.html">Фисташка и малина</a></h3><p class="card-description">Фисташковый бисквит, крем-чиз и малиновая прослойка.</p><div class="card-bottom"><p><strong>2 100 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-pistachio.html" aria-label="Открыть торт «Фисташка и малина»">↗</a></div></div>
-  </article>
-</li><li class="product-card" data-category="Фруктовые" data-price="1500" data-name="Лимонный">
-  <article>
-    <a class="card-image" href="cake-lemon.html" aria-label="Подробнее о торте «Лимонный»"><img src="assets/lemon.jpg" width="640" height="480" loading="lazy" alt="Торт «Лимонный»: фруктовые вкус, крем и украшения"></a>
-    <div class="card-content"><p class="eyebrow">Фруктовые</p><h3><a href="cake-lemon.html">Лимонный</a></h3><p class="card-description">Воздушный бисквит с цедрой, сливочный крем и лимонный курд.</p><div class="card-bottom"><p><strong>1 500 ₽</strong><span> / кг</span></p><a class="card-arrow" href="cake-lemon.html" aria-label="Открыть торт «Лимонный»">↗</a></div></div>
-  </article>
-</li></ul></section>
+<section class="section container" aria-labelledby="popular-title"><div class="section-heading"><div><p class="eyebrow">Есть повод для кусочка</p><h2 id="popular-title">Выберите свой вкус</h2></div><a class="text-link" href="catalog.html">Все торты →</a></div><p id="data-status" role="status">Загружаем торты…</p><ul id="home-list" class="product-grid"></ul></section>
 <section class="order-banner container" aria-labelledby="personal-title"><div><p class="eyebrow">Особенный, как ваш праздник</p><h2 id="personal-title">Ваш торт. Ваши правила.</h2><p>Выберите основу, начинку и размер. А мы оставим место для самого главного — ваших слов.</p></div><a class="button" href="order.html">Собрать торт →</a></section>
 
 </main>
