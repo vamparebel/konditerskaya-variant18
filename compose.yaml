@@ -10,9 +10,6 @@ services:
       DEMO_EMAIL: "${DEMO_EMAIL:-}"
       DEMO_PASSWORD: "${DEMO_PASSWORD:-}"
       DEMO_NAME: "${DEMO_NAME:-Проверка}"
-      DEMO_EMAIL: "${DEMO_EMAIL:-}"
-      DEMO_PASSWORD: "${DEMO_PASSWORD:-}"
-      DEMO_NAME: "${DEMO_NAME:-Проверка}"
     volumes:
       - bakery-data:/app/data
 
