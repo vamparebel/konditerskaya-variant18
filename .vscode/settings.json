@@ -1,0 +1,10 @@
+{
+  "files.exclude": {
+    ".venv": true,
+    ".pytest_cache": true,
+    "**/__pycache__": true,
+    "tests": true,
+    "requirements-dev.txt": true,
+    ".vscode": true
+  }
+}
